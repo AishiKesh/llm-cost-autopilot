@@ -1,0 +1,214 @@
+prompt,tier
+What is the capital of France?,1
+What is the capital of France? Answer directly.,1
+What is the capital of France? Please keep the response clear.,1
+What is the capital of France? Follow the instructions strictly.,1
+What is the capital of France? Be concise and accurate.,1
+What is the capital of France? Provide a well-structured output.,1
+What is the capital of France? Do not include extra filler.,1
+Fix grammar: Her go to school yesterday morning.,1
+Fix grammar: Her go to school yesterday morning. Answer directly.,1
+Fix grammar: Her go to school yesterday morning. Please keep the response clear.,1
+Fix grammar: Her go to school yesterday morning. Follow the instructions strictly.,1
+Fix grammar: Her go to school yesterday morning. Be concise and accurate.,1
+Fix grammar: Her go to school yesterday morning. Provide a well-structured output.,1
+Fix grammar: Her go to school yesterday morning. Do not include extra filler.,1
+Extract the city name: I relocated to Agartala last year.,1
+Extract the city name: I relocated to Agartala last year. Answer directly.,1
+Extract the city name: I relocated to Agartala last year. Please keep the response clear.,1
+Extract the city name: I relocated to Agartala last year. Follow the instructions strictly.,1
+Extract the city name: I relocated to Agartala last year. Be concise and accurate.,1
+Extract the city name: I relocated to Agartala last year. Provide a well-structured output.,1
+Extract the city name: I relocated to Agartala last year. Do not include extra filler.,1
+Convert 'hello world' to uppercase.,1
+Convert 'hello world' to uppercase. Answer directly.,1
+Convert 'hello world' to uppercase. Please keep the response clear.,1
+Convert 'hello world' to uppercase. Follow the instructions strictly.,1
+Convert 'hello world' to uppercase. Be concise and accurate.,1
+Convert 'hello world' to uppercase. Provide a well-structured output.,1
+Convert 'hello world' to uppercase. Do not include extra filler.,1
+What is 18 multiplied by 7?,1
+What is 18 multiplied by 7? Answer directly.,1
+What is 18 multiplied by 7? Please keep the response clear.,1
+What is 18 multiplied by 7? Follow the instructions strictly.,1
+What is 18 multiplied by 7? Be concise and accurate.,1
+What is 18 multiplied by 7? Provide a well-structured output.,1
+What is 18 multiplied by 7? Do not include extra filler.,1
+"Translate to Hindi: Good morning, how are you?",1
+"Translate to Hindi: Good morning, how are you? Answer directly.",1
+"Translate to Hindi: Good morning, how are you? Please keep the response clear.",1
+"Translate to Hindi: Good morning, how are you? Follow the instructions strictly.",1
+"Translate to Hindi: Good morning, how are you? Be concise and accurate.",1
+"Translate to Hindi: Good morning, how are you? Provide a well-structured output.",1
+"Translate to Hindi: Good morning, how are you? Do not include extra filler.",1
+Extract the email address: Please contact support at help@company.com.,1
+Extract the email address: Please contact support at help@company.com. Answer directly.,1
+Extract the email address: Please contact support at help@company.com. Please keep the response clear.,1
+Extract the email address: Please contact support at help@company.com. Follow the instructions strictly.,1
+Extract the email address: Please contact support at help@company.com. Be concise and accurate.,1
+Extract the email address: Please contact support at help@company.com. Provide a well-structured output.,1
+Extract the email address: Please contact support at help@company.com. Do not include extra filler.,1
+"Format this date into YYYY-MM-DD: November 22, 2026.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Answer directly.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Please keep the response clear.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Follow the instructions strictly.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Be concise and accurate.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Provide a well-structured output.",1
+"Format this date into YYYY-MM-DD: November 22, 2026. Do not include extra filler.",1
+Who wrote the play Macbeth?,1
+Who wrote the play Macbeth? Answer directly.,1
+Who wrote the play Macbeth? Please keep the response clear.,1
+Who wrote the play Macbeth? Follow the instructions strictly.,1
+Who wrote the play Macbeth? Be concise and accurate.,1
+Who wrote the play Macbeth? Provide a well-structured output.,1
+Who wrote the play Macbeth? Do not include extra filler.,1
+What is the boiling point of water at sea level?,1
+What is the boiling point of water at sea level? Answer directly.,1
+What is the boiling point of water at sea level? Please keep the response clear.,1
+What is the boiling point of water at sea level? Follow the instructions strictly.,1
+What is the boiling point of water at sea level? Be concise and accurate.,1
+What is the boiling point of water at sea level? Provide a well-structured output.,1
+What is the boiling point of water at sea level? Do not include extra filler.,1
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations...,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Answer directly.,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Please keep the response clear.,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Follow the instructions strictly.,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Be concise and accurate.,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Provide a well-structured output.,2
+Summarize this article in 3 bullet points: Quantum computing uses qubits to perform calculations... Do not include extra filler.,2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.'",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Answer directly.",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Please keep the response clear.",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Follow the instructions strictly.",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Be concise and accurate.",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Provide a well-structured output.",2
+"Classify these customer reviews into Positive, Neutral, or Negative: 'Great battery life, slow delivery.' Do not include extra filler.",2
+Compare the key differences between SQL and NoSQL databases in a markdown table.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Answer directly.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Please keep the response clear.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Follow the instructions strictly.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Be concise and accurate.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Provide a well-structured output.,2
+Compare the key differences between SQL and NoSQL databases in a markdown table. Do not include extra filler.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.',2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Answer directly.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Please keep the response clear.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Follow the instructions strictly.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Be concise and accurate.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Provide a well-structured output.,2
+Analyze the sentiment and main complaint in this support ticket: 'My order #402 arrived damaged.' Do not include extra filler.,2
+Rephrase the following paragraph for an executive summary without losing key metrics.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Answer directly.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Please keep the response clear.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Follow the instructions strictly.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Be concise and accurate.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Provide a well-structured output.,2
+Rephrase the following paragraph for an executive summary without losing key metrics. Do not include extra filler.,2
+"Extract all person names, organizations, and dates from this contract text in JSON format.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Answer directly.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Please keep the response clear.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Follow the instructions strictly.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Be concise and accurate.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Provide a well-structured output.",2
+"Extract all person names, organizations, and dates from this contract text in JSON format. Do not include extra filler.",2
+Evaluate the pros and cons of monolithic vs microservices architecture.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Answer directly.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Please keep the response clear.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Follow the instructions strictly.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Be concise and accurate.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Provide a well-structured output.,2
+Evaluate the pros and cons of monolithic vs microservices architecture. Do not include extra filler.,2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Answer directly.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Please keep the response clear.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Follow the instructions strictly.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Be concise and accurate.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Provide a well-structured output.",2
+"Categorize these expenses into Food, Travel, or Utilities: Uber ride, Swiggy order, Electricity bill. Do not include extra filler.",2
+Summarize the key findings of this research abstract in under 50 words.,2
+Summarize the key findings of this research abstract in under 50 words. Answer directly.,2
+Summarize the key findings of this research abstract in under 50 words. Please keep the response clear.,2
+Summarize the key findings of this research abstract in under 50 words. Follow the instructions strictly.,2
+Summarize the key findings of this research abstract in under 50 words. Be concise and accurate.,2
+Summarize the key findings of this research abstract in under 50 words. Provide a well-structured output.,2
+Summarize the key findings of this research abstract in under 50 words. Do not include extra filler.,2
+Compare REST APIs and GraphQL based on data fetching and caching.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Answer directly.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Please keep the response clear.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Follow the instructions strictly.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Be concise and accurate.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Provide a well-structured output.,2
+Compare REST APIs and GraphQL based on data fetching and caching. Do not include extra filler.,2
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Answer directly.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Please keep the response clear.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Follow the instructions strictly.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Be concise and accurate.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Provide a well-structured output.,3
+Write a Python function to find the longest palindromic substring in O(N) time using Manacher's algorithm. Do not include extra filler.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Answer directly.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Please keep the response clear.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Follow the instructions strictly.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Be concise and accurate.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Provide a well-structured output.,3
+Solve for x: 3x^2 + 5x - 12 = 0 and explain every step of the quadratic formula. Do not include extra filler.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Answer directly.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Please keep the response clear.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Follow the instructions strictly.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Be concise and accurate.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Provide a well-structured output.,3
+Write a short sci-fi story about an autonomous AI discovering consciousness on a deep-space station. Do not include extra filler.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Answer directly.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Please keep the response clear.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Follow the instructions strictly.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Be concise and accurate.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Provide a well-structured output.,3
+Design a scalable microservice architecture for a high-traffic e-commerce checkout system. Do not include extra filler.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Answer directly.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Please keep the response clear.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Follow the instructions strictly.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Be concise and accurate.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Provide a well-structured output.,3
+Derive the Fast Fourier Transform butterfly diagram logic for N=8. Do not include extra filler.,3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Answer directly.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Please keep the response clear.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Follow the instructions strictly.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Be concise and accurate.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Provide a well-structured output.",3
+"Write a complete FastAPI endpoint with JWT authentication, Pydantic validation, and SQLite integration. Do not include extra filler.",3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Answer directly.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Please keep the response clear.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Follow the instructions strictly.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Be concise and accurate.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Provide a well-structured output.,3
+Compare transformer self-attention with recurrent neural network sequence modeling mathematically. Do not include extra filler.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Answer directly.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Please keep the response clear.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Follow the instructions strictly.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Be concise and accurate.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Provide a well-structured output.,3
+Debug this asynchronous Python worker script that causes a memory leak during PDF batch processing. Do not include extra filler.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Answer directly.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Please keep the response clear.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Follow the instructions strictly.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Be concise and accurate.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Provide a well-structured output.,3
+Write an optimized PostgreSQL query using window functions to calculate a 7-day rolling revenue average. Do not include extra filler.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Answer directly.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Please keep the response clear.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Follow the instructions strictly.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Be concise and accurate.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Provide a well-structured output.,3
+Prove by mathematical induction that 1 + 2 + 3 + ... + n = n(n+1)/2 for all positive integers. Do not include extra filler.,3
+Prove mathematically why there are infinitely many prime numbers.,3
+Prove mathematically why there are infinitely many prime numbers.,3
+Prove mathematically why there are infinitely many prime numbers.,3

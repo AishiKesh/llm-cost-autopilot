@@ -1,0 +1,25 @@
+{
+  "held_out_accuracy_percent": 95.24,
+  "confusion_matrix": [
+    [
+      14,
+      0,
+      0
+    ],
+    [
+      0,
+      14,
+      0
+    ],
+    [
+      1,
+      1,
+      12
+    ]
+  ],
+  "labels": [
+    "Tier 1 (Simple)",
+    "Tier 2 (Moderate)",
+    "Tier 3 (Complex)"
+  ]
+}

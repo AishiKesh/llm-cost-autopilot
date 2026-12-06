@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-11-26T10:20:45.726252",
+    "prompt": "temperature of agartala today",
+    "original_model": "openai/gpt-oss-20b",
+    "escalated_model": "openai/gpt-oss-120b",
+    "cost_delta_usd": -1.8e-05,
+    "quality_gap": 3,
+    "reason": "SCORE: 2\nREASON: The candidate deviates from the reference refusal and does not provide the requested temperature, offering only indirect guidance."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Capital of France?",
+    "latency_sec": 61.0319,
+    "tokens_used": 9,
+    "cost_usd": 2.5e-05,
+    "output": "The capital of France is **Paris**...."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Extract names: John works at Google in NYC.",
+    "latency_sec": 51.7294,
+    "tokens_used": 28,
+    "cost_usd": 8.1e-05,
+    "output": "Here are the names extracted from the sentence:  *..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Summarize: Quantum computing harnesses quantum mechanics to solve complex problems faster...",
+    "latency_sec": 69.2153,
+    "tokens_used": 99,
+    "cost_usd": 0.000338,
+    "output": "**Summary:**  Quantum computing uses the principle..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Write a Python function to check for palindromes.",
+    "latency_sec": 99.8045,
+    "tokens_used": 140,
+    "cost_usd": 0.000501,
+    "output": "Here is a robust Python function that checks if a ..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Explain the difference between TCP and UDP in simple terms.",
+    "latency_sec": 18.3245,
+    "tokens_used": 489,
+    "cost_usd": 0.001804,
+    "output": "Think of **TCP** and **UDP** as two different ways..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Fix grammar: Her go to school yesterday morning.",
+    "latency_sec": 67.5002,
+    "tokens_used": 14,
+    "cost_usd": 2.9e-05,
+    "output": "**She went** to school yesterday morning...."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Convert this JSON to XML format: {'name': 'Alice', 'age': 25}",
+    "latency_sec": 32.2473,
+    "tokens_used": 51,
+    "cost_usd": 0.000161,
+    "output": "Here is the XML representation:  ```xml <?xml vers..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "What are three key benefits of exercise?",
+    "latency_sec": 59.8666,
+    "tokens_used": 153,
+    "cost_usd": 0.000553,
+    "output": "Three key benefits of regular exercise include:  1..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Solve for x: 3x + 15 = 45.",
+    "latency_sec": 69.9712,
+    "tokens_used": 52,
+    "cost_usd": 0.000171,
+    "output": "To solve for $x$, follow these steps:  1. **Subtra..."
+  },
+  {
+    "model_id": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt": "Translate to Spanish: Hello, how can I help you today?",
+    "latency_sec": 114.4065,
+    "tokens_used": 52,
+    "cost_usd": 0.000165,
+    "output": "Here are the most common translations depending on..."
+  }
+]

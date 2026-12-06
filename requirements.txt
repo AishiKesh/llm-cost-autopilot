@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+joblib
+pandas
+scikit-learn
+python-dotenv
+groq
+google-genai
+streamlit
+plotly

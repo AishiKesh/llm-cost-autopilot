@@ -1,0 +1,32 @@
+services:
+  router-api:
+    build: .
+    container_name: llm-router-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./router_audit.db:/app/router_audit.db
+      - ./labeled_dataset.csv:/app/labeled_dataset.csv
+      - ./classifier.pkl:/app/classifier.pkl
+      - ./routing_config.json:/app/routing_config.json
+    restart: unless-stopped
+
+  verification-worker:
+    build: .
+    container_name: llm-verification-worker
+    command: ["python", "worker.py"]
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./router_audit.db:/app/router_audit.db
+      - ./labeled_dataset.csv:/app/labeled_dataset.csv
+      - ./classifier.pkl:/app/classifier.pkl
+      - ./routing_failures.json:/app/routing_failures.json
+      - ./escalation_logs.json:/app/escalation_logs.json
+    depends_on:
+      - router-api
+    restart: unless-stopped

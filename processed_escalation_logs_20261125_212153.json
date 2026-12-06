@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-11-24T12:19:12.793876",
+    "prompt": "Prove mathematically why there are infinitely many prime numbers.",
+    "original_model": "openai/gpt-oss-20b",
+    "escalated_model": "openai/gpt-oss-120b",
+    "cost_delta_usd": 0.000473,
+    "quality_gap": 3,
+    "reason": "SCORE: 2\nREASON: The Euclid proof contains a logical error about the divisor q, making the answer inaccurate despite covering similar content."
+  }
+]

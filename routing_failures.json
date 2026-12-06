@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-11-26T10:18:38.816589",
+    "prompt": "Write a Python function to implement binary search and analyze its time complexity.",
+    "use_case": "summarization",
+    "predicted_tier": 2,
+    "correct_tier": 3,
+    "original_model": "qwen/qwen3.8-27b",
+    "judge_score": 3,
+    "quality_gap": 2,
+    "reason": "SCORE: 3\nREASON: The function is correct, but the analysis is superficial and omits detailed proof, space‑complexity discussion, and other explanatory content present in the reference."
+  }
+]
