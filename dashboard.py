@@ -27,14 +27,16 @@ def load_audit_data() -> pd.DataFrame:
 # --- Sidebar: Read-Only Portfolio Info ---
 st.sidebar.header("About This Dashboard")
 st.sidebar.info(
-    "**Read-Only Telemetry Showcase**\n\n"
-    "This deployed dashboard visualizes benchmark results stored in `router_audit.db` "
-    "without exposing live FastAPI inference endpoints or API keys."
+    "**Read-Only Mode (Broke Developer Edition)** 💸\n\n"
+    "This dashboard runs strictly on logged benchmark data from `router_audit.db`. "
+    "I *wanted* to give you a live prompt box, but my wallet said **no**—I'm surviving "
+    "on free-tier API keys with tiny quotas that would get wiped out in 10 minutes flat! 🫠"
 )
+
 st.sidebar.markdown(
     "**Source Code:** [GitHub Repository](https://github.com/AishiKesh/llm-cost-autopilot)\n\n"
-    "**Run Live Locally:** Clone the repo and run `docker compose up --build -d` "
-    "with your own Groq & Gemini keys."
+    "**Want to test it live?** Clone the repo, run `docker compose up --build -d`, "
+    "and burn *your own* free Groq & Gemini credits! 😉"
 )
 
 # --- Main Dashboard Header ---
