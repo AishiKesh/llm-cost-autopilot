@@ -1,19 +1,21 @@
+import os
 import sqlite3
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from logger import DB_FILE, init_db
-from router import route_and_execute
+
+DB_FILE = "router_audit.db"
 
 st.set_page_config(
     page_title="LLM Cost Autopilot — Audit & Savings Dashboard",
     layout="wide"
 )
 
-init_db()
-
 def load_audit_data() -> pd.DataFrame:
-    conn = sqlite3.connect(DB_FILE)
+    if not os.path.exists(DB_FILE):
+        return pd.DataFrame()
+    # Open SQLite in strict read-only URI mode so deployed visitors cannot modify data
+    conn = sqlite3.connect(f"file:{DB_FILE}?mode=ro", uri=True)
     df = pd.read_sql_query("SELECT * FROM request_logs ORDER BY timestamp ASC", conn)
     conn.close()
     if not df.empty:
@@ -22,32 +24,27 @@ def load_audit_data() -> pd.DataFrame:
         df["week"] = df["timestamp"].dt.to_period("W").apply(lambda r: str(r.start_time.date()))
     return df
 
-# --- Sidebar: Live Router Testing ---
-st.sidebar.header("Live Router Console")
-test_prompt = st.sidebar.text_area(
-    "Send a prompt through the router:",
-    placeholder="e.g., Extract name and role in JSON: Aishi is an EIE undergrad at NIT Agartala."
+# --- Sidebar: Read-Only Portfolio Info ---
+st.sidebar.header("About This Dashboard")
+st.sidebar.info(
+    "**Read-Only Telemetry Showcase**\n\n"
+    "This deployed dashboard visualizes benchmark results stored in `router_audit.db` "
+    "without exposing live FastAPI inference endpoints or API keys."
 )
-auto_esc = st.sidebar.checkbox("Enable Real-Time Auto-Escalation", value=False)
-if st.sidebar.button("Route & Execute", type="primary"):
-    if test_prompt.strip():
-        with st.spinner("Routing request & verifying quality..."):
-            output = route_and_execute(test_prompt.strip(), auto_escalate=auto_esc, wait_for_async=True)
-        if output:
-            st.sidebar.success("Logged to router_audit.db!")
-            st.sidebar.markdown("**Model Response:**")
-            st.sidebar.write(output)
-        else:
-            st.sidebar.error("Request failed due to network timeout.")
+st.sidebar.markdown(
+    "**Source Code:** [GitHub Repository](https://github.com/AishiKesh/llm-cost-autopilot)\n\n"
+    "**Run Live Locally:** Clone the repo and run `docker compose up --build -d` "
+    "with your own Groq & Gemini keys."
+)
 
 # --- Main Dashboard Header ---
 st.title("LLM Cost Autopilot — Telemetry & Cost Savings Dashboard")
-st.caption("Real-time cost tracking, model routing distribution, quality verification scores, and escalation telemetry.")
+st.caption("Read-only telemetry: cost tracking, model routing distribution, quality verification scores, and escalation logs.")
 
 df = load_audit_data()
 
 if df.empty:
-    st.warning("No requests logged in `router_audit.db` yet. Run `python router.py` or use the sidebar console to send your first request.")
+    st.warning("No requests found in `router_audit.db`. Make sure `router_audit.db` is committed to the repository.")
     st.stop()
 
 # --- Headline "Money Shot" Metrics ---
@@ -106,7 +103,7 @@ with col1:
             "All-GPT-4o Baseline": "#ff5252"
         }
     )
-    st.plotly_chart(fig_spend, width="stretch")
+    st.plotly_chart(fig_spend, use_container_width=True)
 
 with col2:
     st.subheader("Routing Distribution by Model")
@@ -119,7 +116,7 @@ with col2:
         hole=0.4
     )
     fig_pie.update_traces(textposition="inside", textinfo="percent+label")
-    st.plotly_chart(fig_pie, width="stretch")
+    st.plotly_chart(fig_pie, use_container_width=True)
 
 # --- Row 2: Quality Score Distribution + Escalation Rate Over Time ---
 col3, col4 = st.columns(2)
@@ -141,7 +138,7 @@ with col3:
             color_continuous_scale=["#ff5252", "#ffab40", "#00e676"]
         )
         fig_qual.update_xaxes(type="category")
-        st.plotly_chart(fig_qual, width="stretch")
+        st.plotly_chart(fig_qual, use_container_width=True)
 
 with col4:
     st.subheader("Escalation Rate Over Time (%)")
@@ -158,7 +155,7 @@ with col4:
         labels={"date": "Date", "escalation_rate_pct": "Escalation Rate (%)"}
     )
     fig_esc.update_yaxes(range=[0, 105])
-    st.plotly_chart(fig_esc, width="stretch")
+    st.plotly_chart(fig_esc, use_container_width=True)
 
 # --- Full Audit Trail Table ---
 st.divider()
@@ -167,4 +164,4 @@ display_cols = [
     "id", "timestamp", "prompt_hash", "complexity_tier", "routed_model",
     "actual_cost", "gpt4o_cost", "latency", "quality_score", "escalated"
 ]
-st.dataframe(df[display_cols].sort_values(by="id", ascending=False), width="stretch")
+st.dataframe(df[display_cols].sort_values(by="id", ascending=False), use_container_width=True)
